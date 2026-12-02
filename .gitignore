@@ -1,0 +1,15 @@
+# Video files
+/videos/
+# MediaMTX executable and generated certificates
+/streaming/mediamtx/mediamtx.exe
+/streaming/mediamtx/auto.key
+/streaming/mediamtx/auto.crt
+# Downloaded archives and duplicate folders
+*.zip
+/mediamtx-1.22.0/
+/mediamtx_v1.22.0_windows_amd64/
+# Python generated files
+__pycache__/
+*.pyc
+# Environment variables and secrets
+.env
