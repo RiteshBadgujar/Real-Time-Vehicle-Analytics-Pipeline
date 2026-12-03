@@ -1,0 +1,10 @@
+ultralytics
+lap>=0.5.12
+opencv-python
+fastapi
+python-multipart
+uvicorn
+psycopg[binary]
+python-dotenv
+pytest
+httpx

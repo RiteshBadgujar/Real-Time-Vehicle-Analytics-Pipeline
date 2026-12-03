@@ -1,15 +1,45 @@
-# Video files
-/videos/
-# MediaMTX executable and generated certificates
-/streaming/mediamtx/mediamtx.exe
-/streaming/mediamtx/auto.key
-/streaming/mediamtx/auto.crt
-# Downloaded archives and duplicate folders
-*.zip
-/mediamtx-1.22.0/
-/mediamtx_v1.22.0_windows_amd64/
-# Python generated files
+
+# Python environment
+.venv/
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Node dependencies
+node_modules/
+
 # Environment variables and secrets
 .env
+.env.*
+
+# Video files
+videos/
+
+# YOLO model weights
+*.pt
+
+# MediaMTX executable and certificates
+streaming/mediamtx/mediamtx.exe
+streaming/mediamtx/auto.key
+streaming/mediamtx/auto.crt
+
+# Downloaded archives
+*.zip
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Python test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build files
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
